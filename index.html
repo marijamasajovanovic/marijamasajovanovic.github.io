@@ -89,34 +89,27 @@
             <a class="btn btn-ink mt-3" href="#rooms">Enter the rooms <span class="arrow">&rarr;</span></a>
           </div>
 
-          <!-- Crtež desno: 5 od 12 kolona. text-center = crtež u sredini kolone.
-               Ovo je SVG, crtež napisan kodom: linije (path), krug (circle), pravougaonik (rect).
-               Kasnije ga možeš zameniti svojim crtežom: <img src="assets/img/door.svg" alt=""> -->
-          <div class="col-lg-5 text-center">
-            <svg class="hero-art" viewBox="0 0 320 360" fill="none" stroke="#111111" stroke-width="2.5"
-                 stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Line drawing of an open door">
-              <!-- znak sa brojem iznad vrata -->
-              <rect x="128" y="22" width="56" height="24" rx="4"/>
-              <path d="M146 34h20"/>
-              <!-- tamni prostor iza vrata -->
-              <path d="M94 318 L95 62 Q152 57 210 62 L209 318 Z" fill="#111111"/>
-              <!-- otvorena vrata -->
-              <path d="M95 62 L48 84 L46 334 L94 318 Z" fill="#F6F4EE"/>
-              <circle cx="60" cy="206" r="4" fill="#111111"/>
-              <!-- svetlo na podu ispred vrata -->
-              <path d="M97 320 L207 320 L292 348 L64 348 Z" fill="#E6E1D7" stroke="none"/>
-              <!-- pod -->
-              <path d="M16 320 Q160 315 304 321"/>
-              <!-- male linije kao sjaj -->
-              <path d="M238 70 l14 -10"/>
-              <path d="M244 96 l18 0"/>
-              <path d="M238 122 l14 10"/>
-            </svg>
-          </div>
+    <!-- Dva punoglavca jedan naspram drugog: beli (samo obris) i crni.
+     Oba koriste isti oblik kao logo, levi je samo okrenut kao u ogledalu. -->
+<svg class="hero-art" viewBox="-3 -3 226 106" role="img" aria-label="Two tadpoles facing each other">
 
-        </div>
-      </div>
-    </section>
+  <!-- Levi, beli punoglavac: scale(-1 1) ga okreće u ogledalu da gleda udesno -->
+  <g transform="translate(100 0) scale(-1 1)">
+    <path d="M0 0 H50 A50 50 0 0 1 50 100 H25 A25 25 0 0 1 25 50 H50 A50 50 0 0 1 0 0 Z"
+          fill="#F6F4EE" stroke="#111111" stroke-width="1.75"/>
+    <!-- crno oko -->
+    <circle cx="12.5" cy="69" r="5" fill="#111111"/>
+  </g>
+
+  <!-- Desni, crni punoglavac: pomeren udesno, gleda ulevo -->
+  <g transform="translate(120 0)">
+    <path d="M0 0 H50 A50 50 0 0 1 50 100 H25 A25 25 0 0 1 25 50 H50 A50 50 0 0 1 0 0 Z"
+          fill="#111111"/>
+    <!-- belo oko -->
+    <circle cx="12.5" cy="69" r="5" fill="#F6F4EE"/>
+  </g>
+
+</svg>
 
 
     <!-- ============ PROLOGUE: priča o Pre imena ============ -->
