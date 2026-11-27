@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Room Before the Name · Pre imena / Meko · Marija Masa Jovanovic</title>
+  <meta name="description" content="The Room Before the Name: Pre imena / Meko. A room from the portfolio of Marija Masa Jovanovic.">
+
+  <!-- Isto kao na početnoj, samo sa ../ jer je ova stranica u folderu rooms/ -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&family=Roboto+Slab:wght@300;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR (isti u svim sobama) ============
+       Linkovi ka drugim sobama nemaju ../ jer su sve sobe u istom folderu.
+       Linkovi ka početnoj imaju ../ (jedan folder gore). -->
+  <header>
+    <nav class="navbar navbar-expand-lg site-nav sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="../index.html">punoglavac</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Rooms</a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="../index.html#rooms">All rooms</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="meko.html">The Room Before the Name <span class="text-secondary">Meko</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="web3-kamp.html">The Vault <span class="text-secondary">Web3 Kamp</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="stratid.html">The Watchtower <span class="text-secondary">Stratid</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="decypher.html">The Stable <span class="text-secondary">DeCypher</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="hera.html">The Lab <span class="text-secondary">Hera</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="momak-u-stilu.html">The Set <span class="text-secondary">Momak u stilu</span></a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#now">Now</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#contact">Contact</a></li>
+            <li class="nav-item"><a class="btn btn-ink" href="../assets/cv/marija-masa-jovanovic-cv.pdf">CV</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- ============ ULAZ U SOBU: ime, projekat, oznake, narator ============ -->
+    <section class="room-hero">
+      <div class="container">
+        <a class="back-link" href="../index.html#rooms">&larr; All rooms</a>
+
+        <h1 class="room-title">The Room Before the Name</h1>
+        <p class="room-subtitle">Pre imena / Meko</p>
+
+        <div class="d-flex flex-wrap gap-2 mb-4">
+          <span class="room-label">University</span>
+          <span class="room-label room-label-where">RAF</span>
+        </div>
+
+        <!-- Narator: jedna rečenica tankim serif fontom. Posle nje ide poslovni deo -->
+        <p class="narrator">Before it had a name, Meko was a quiet ceramics studio, and three very different people who might walk in.</p>
+      </div>
+    </section>
+
+
+    <div class="container">
+
+      <!-- ============ SLIKA: zasad blok sa natpisom "Photo", široki odnos 21:9 ============
+           Kasnije umesto <div class="room-placeholder">Photo</div> ide:
+           <img src="../assets/img/IME-SLIKE.webp" alt="OPIS SLIKE" class="object-fit-cover"> -->
+      <div class="room-image ratio ratio-21x9">
+        <div class="room-placeholder">Photo</div>
+      </div>
+
+      <!-- ============ POSLOVNI DEO SOBE ============
+           col-lg-8: tekst zauzima 8 od 12 kolona, da linije ne budu preduge -->
+      <div class="row">
+        <div class="col-lg-8">
+          <!-- Ključne informacije: običan tekst, jedna ispod druge -->
+          <section class="room-section">
+            <h2>Key information</h2>
+            <ul class="list-unstyled">
+              <li><strong>Where:</strong> RAF, Union University, Belgrade</li>
+              <li><strong>When:</strong> 2026</li>
+              <li><strong>Team:</strong> Solo project, bachelor's thesis</li>
+              <li><strong>My role:</strong> Research, personas, UI design, evaluation</li>
+            </ul>
+          </section>
+
+          <section class="room-section">
+            <h2>Context</h2>
+            <p><em>Pre imena</em>, Serbian for "before the name", was my bachelor's thesis in Multimedia Design. The question behind it: what happens to an interface when you design it for one specific person instead of an average user? I chose ceramics workshops as the setting, a world I know well as a hobbyist.</p>
+          </section>
+
+          <section class="room-section">
+            <h2>Problem</h2>
+            <p>Booking apps are usually designed for an imagined average user. Personas are meant to fix that, but in practice they often end up as decoration in a document, instead of something that actually drives design decisions.</p>
+          </section>
+
+          <section class="room-section">
+            <h2>What I built</h2>
+            <p>Three proto-personas inspired by literary characters: Edit, after Dostoevsky's Raskolnikov, Noa, after Kafka's Josef K., and Liv, after Proust's narrator. Each persona received one design priority, which I translated into concrete interface decisions.</p>
+            <p>The result was Meko, a Figma prototype of a ceramics workshop booking app in three visually distinct variants: Edit in cream and paper tones, Noa in dark mode, and Liv in dusty pink and clay.</p>
+          </section>
+
+          <section class="room-section">
+            <h2>Outcome</h2>
+            <p>I evaluated the three variants with 28 participants through a questionnaire. Liv was preferred by 50% of participants, Noa by 32% and Edit by 18%.</p>
+          </section>
+
+          <section class="room-section">
+            <h2>What I learned</h2>
+            <!-- NACRT: prepravi svojim rečima -->
+            <p>Personas are only useful when they force a decision. And the part of the work I enjoy most is not the final screen, but everything that comes before it.</p>
+          </section>
+        </div>
+      </div>
+
+      <!-- ============ PRETHODNA I SLEDEĆA SOBA ============ -->
+      <nav class="room-nav d-flex flex-wrap justify-content-between gap-3 mb-5" aria-label="Rooms">
+        <a class="btn btn-line" href="momak-u-stilu.html">&larr; The Set</a>
+        <a class="btn btn-ink" href="web3-kamp.html">The Vault <span class="arrow">&rarr;</span></a>
+      </nav>
+
+    </div>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer border-top">
+    <div class="container text-center">
+      <p class="text-secondary mx-auto mb-0">© 2026</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
