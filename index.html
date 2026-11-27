@@ -158,10 +158,11 @@
           <!-- SOBA 1. Šablon kartice: kopiraj ceo <div class="col"> za novu sobu -->
           <div class="col">
             <a class="room-card" href="rooms/meko.html">
-              <!-- ratio ratio-16x9: mesto za sliku uvek ima odnos 16:9.
-                   Kasnije umesto <div class="room-placeholder">Photo</div> ide:
-                   <img src="assets/img/meko.webp" alt="OPIS SLIKE"> -->
-              <div class="room-media ratio ratio-16x9"><div class="room-placeholder">Photo</div></div>
+            
+              <!-- Slika sobe: crno-bela, u boji kad pređeš mišem (to radi CSS, .room-media img) -->
+        <div class="room-media ratio ratio-16x9">
+        <img src="assets/img/meko.jpg" alt="Meko app screens on a phone" loading="lazy">
+        </div>
               <div class="room-body">
                 <div class="d-flex flex-wrap gap-2 mb-3">
                   <span class="room-label">University</span>
