@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Stable · DeCypher · Marija Masa Jovanovic</title>
+  <meta name="description" content="The Stable: DeCypher. A room from the portfolio of Marija Masa Jovanovic.">
+
+  <!-- Isto kao na početnoj, samo sa ../ jer je ova stranica u folderu rooms/ -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&family=Roboto+Slab:wght@300;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR (isti u svim sobama) ============
+       Linkovi ka drugim sobama nemaju ../ jer su sve sobe u istom folderu.
+       Linkovi ka početnoj imaju ../ (jedan folder gore). -->
+  <header>
+    <nav class="navbar navbar-expand-lg site-nav sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="../index.html">punoglavac</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Rooms</a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="../index.html#rooms">All rooms</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="meko.html">The Room Before the Name <span class="text-secondary">Meko</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="web3-kamp.html">The Vault <span class="text-secondary">Web3 Kamp</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="stratid.html">The Watchtower <span class="text-secondary">Stratid</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="decypher.html">The Stable <span class="text-secondary">DeCypher</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="hera.html">The Lab <span class="text-secondary">Hera</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="momak-u-stilu.html">The Set <span class="text-secondary">Momak u stilu</span></a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#now">Now</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#contact">Contact</a></li>
+            <li class="nav-item"><a class="btn btn-ink" href="../assets/cv/marija-masa-jovanovic-cv.pdf">CV</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- ============ ULAZ U SOBU: ime, projekat, oznake, narator ============ -->
+    <section class="room-hero">
+      <div class="container">
+        <a class="back-link" href="../index.html#rooms">&larr; All rooms</a>
+
+        <h1 class="room-title">The Stable</h1>
+        <p class="room-subtitle">DeCypher</p>
+
+        <div class="d-flex flex-wrap gap-2 mb-4">
+          <span class="room-label">Summer school</span>
+          <span class="room-label room-label-where">HEC-TUM</span>
+        </div>
+
+        <!-- Narator: jedna rečenica tankim serif fontom. Posle nje ide poslovni deo -->
+        <p class="narrator">Before it had a name, DeCypher was a feeling every rider knows: being sure you sit straight, and being wrong.</p>
+      </div>
+    </section>
+
+
+    <div class="container">
+
+      <!-- ============ SLIKA: zasad blok sa natpisom "Photo", široki odnos 21:9 ============
+           Kasnije umesto <div class="room-placeholder">Photo</div> ide:
+           <img src="../assets/img/IME-SLIKE.webp" alt="OPIS SLIKE" class="object-fit-cover"> -->
+      <div class="room-image ratio ratio-21x9">
+        <div class="room-placeholder">Photo</div>
+      </div>
+
+      <!-- ============ POSLOVNI DEO SOBE ============
+           col-lg-8: tekst zauzima 8 od 12 kolona, da linije ne budu preduge -->
+      <div class="row">
+        <div class="col-lg-8">
+          <!-- Ključne informacije: običan tekst, jedna ispod druge -->
+          <section class="room-section">
+            <h2>Key information</h2>
+            <ul class="list-unstyled">
+              <li><strong>Where:</strong> XR hackathon, HEC-TUM summer school</li>
+              <li><strong>When:</strong> 2026</li>
+              <li><strong>Team:</strong> Team of three</li>
+              <li><strong>My role:</strong> <span class="placeholder-text">TODO: npr. concept, research, pitch deck and wireframes</span></li>
+            </ul>
+          </section>
+
+          <section class="room-section">
+            <h2>Context</h2>
+            <p>A hackathon on immersive technology (VR and AR), part of a summer school organised by HEC Paris and the Technical University of Munich (TUM). The brief was to scan the market and propose an idea framed around six questions: what the problem is, how it is solved today, why that falls short, why XR helps, which KPI improves, and what the limitations are. Pitches were graded on a 100-point rubric across seven criteria, from problem identification and motivation for XR to business concept, feasibility, risks and clarity.</p>
+            <p>Our answer was DeCypher, with one line on the opening slide: <em>Step outside your own ride.</em></p>
+          </section>
+
+          <section class="room-section">
+            <h2>Problem</h2>
+            <p>The idea came from my own riding experience. Riders rarely fail from a lack of instruction. They fail because their mental picture of a movement does not match what their body is actually doing, and because they misjudge the horse's speed. A coach gives a correction, but the fix never lands the way it is meant to.</p>
+            <p>Riding is also a two-body problem: the rider tracks their own position and the horse's movement at the same time. Most tools look only at the rider. And because feedback is slow, a verbal cue and a phone video watched later, the same flaw can persist for months, raising injury risk for both rider and horse.</p>
+            <p class="text-secondary">Audience: club-level and semi-professional riders, and the coaches who train them.</p>
+          </section>
+
+          <section class="room-section">
+            <h2>Research</h2>
+            <p>I mapped the existing tools: Sportsbox AI, Onform and Swing Catalyst in golf, OOFSkate in figure skating, Equestrian AiK for rider video analysis, and a marker-based lab system at the University of Delaware. The core technology, AI pose estimation from video, already exists. Our differentiator became three things: VR immersion, rider and horse tracked together, and accessibility with an everyday camera.</p>
+            <p>Three numbers shaped the pitch:</p>
+            <ul>
+              <li><strong>20M+</strong> riders across Germany, the UK and the US</li>
+              <li><strong>d = .36</strong>, VR's measured edge for physical skills, across 25 studies (Kaplan et al., 2020)</li>
+              <li><strong>Up to 35%</strong>: how much less experienced users misjudge real speed in VR (Witte et al., 2025)</li>
+            </ul>
+            <p>I was also explicit about the validation gap: there is no research yet showing that VR beats a coach with video replay. So we built a test for when XR is a rational choice rather than a forced one. XR earns its place when the problem is about perception and spatial relationships, not just information. A rider and a horse are two bodies moving relative to each other, and that relationship is the actual skill.</p>
+          </section>
+
+          <section class="room-section">
+            <h2>What we built</h2>
+            <p>A concept for an app that turns an everyday recording into an immersive 3D review, in four steps: capture with a normal camera, with no markers or sensors; reconstruct rider and horse together in 3D; step inside the ride in VR from any angle, including the horse's point of view; and track progress across sessions.</p>
+            <h3>Key features</h3>
+            <ul>
+              <li>Tap a body part to see muscle engagement and joint angles</li>
+              <li>Speed comparison across intervals, and a fatigue timeline across sessions</li>
+              <li>Predictive care for the horse: gait symmetry and stride power tracked over time, flagged before visible lameness develops</li>
+            </ul>
+            <h3>Business and feasibility</h3>
+            <p>Market sizing (TAM of around 20M riders in our core markets, SAM of 3 to 4M club and competitive riders, SOM starting with pilot clubs in the DACH region), a comparison with existing tools, a three-phase build plan with the technology, team and equipment for each phase (pose estimation with MediaPipe or OpenPose, a Unity app for Quest-class headsets, an optional Bluetooth wearable), and an honest risks slide with a counter for each risk, such as an offline mode for stables with weak wifi.</p>
+            <h3>Deliverables</h3>
+            <p>A 12-slide pitch deck, a pitch guide splitting the deck into three five-minute parts for three speakers, and a low-fidelity wireframe flow of seven screens, from capture and processing to the VR scene, session timeline and predictive report.</p>
+          </section>
+
+          <section class="room-section">
+            <h2>Outcome</h2>
+            <p>The presentation received positive feedback from the jury.</p>
+          </section>
+
+          <section class="room-section">
+            <h2>What I learned</h2>
+            <!-- NACRT: prepravi svojim rečima -->
+            <p>The most convincing part of a pitch is often the honest one. Saying clearly what the research does not prove yet, and why XR still fits this particular problem, made the idea stronger, not weaker.</p>
+          </section>
+        </div>
+      </div>
+
+      <!-- ============ PRETHODNA I SLEDEĆA SOBA ============ -->
+      <nav class="room-nav d-flex flex-wrap justify-content-between gap-3 mb-5" aria-label="Rooms">
+        <a class="btn btn-line" href="stratid.html">&larr; The Watchtower</a>
+        <a class="btn btn-ink" href="hera.html">The Lab <span class="arrow">&rarr;</span></a>
+      </nav>
+
+    </div>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer border-top">
+    <div class="container text-center">
+      <p class="text-secondary mx-auto mb-0">© 2026</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
