@@ -291,6 +291,16 @@ h2 {
   transition: filter 0.4s;
 }
 
+/* Problem oko vertikalne slike/pravilno da ih sece, od vrha */
+.img-top {
+  object-position: top;
+}
+
+/* Slika u svakoj sobi treba da popuni okvir 21:9 bez ikakvog razvlacenja/deformisanja (visak seci) */
+.room-image img {
+  object-fit: cover;
+}
+
 .room-card:hover .room-media img {
   filter: none;
 }
