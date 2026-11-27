@@ -1,0 +1,494 @@
+/* CSS ga nakon Bootstrap-a. Dakle, prvo vazi ono sto napisem u css-u.
+
+   Organizacija: design tokens, bootstrap podesavanja, baza, tipografija, navigacioni bar, buttons, sekcije, sobe (6 kartica na home page-u), sta sad i kontakt, footer, room page */
+
+
+/* DESIGN TOKENS
+   --ime: vrednost;   definise promenljivu
+   var(--ime)         cita promenljivu */
+
+:root {
+  --paper: #F6F4EE;   /* pozadina: krem papir */
+  --sand: #E6E1D7;    /* placeholder dok ne nadjem slike */
+  --line: #BEB8AD;    /* thin lines and borders */
+  --muted: #5F5F5F;   /* sekundarni tekst */
+  --ink-2: #333333;   
+  --ink: #111111;     /* glavni tekst */
+
+  --font-serif: "Roboto Slab", Georgia, serif;  /* naslovi */
+  --font-body: "Inter", sans-serif;              /* sve ostalo */
+  --font-mono: "IBM Plex Mono", monospace;       /* details */
+
+  --radius: 20px;     /* iPhone style ivice */
+}
+
+
+/* BOOTSTRAP PODESAVANJA
+   Dakle, obicaj je da bootstrap boje i font uzima iz svojih promenljivih (--bs-...).
+   Ovde mu menjam te vrednosti kako bi koristio moje, a ne svoje. */
+
+:root {
+  --bs-body-bg: var(--paper);               /* pozadina */
+  --bs-body-color: var(--ink);              /* boja teksta */
+  --bs-body-font-family: var(--font-body);  /* font teksta */
+  --bs-secondary-color: var(--muted);       /* boja za .text-secondary */
+  --bs-border-color: var(--line);           
+  --bs-link-color-rgb: 17, 17, 17;          /* za bootstrap R, G, B  */
+  --bs-link-hover-color-rgb: 51, 51, 51;    
+}
+
+
+/* BAZA */
+
+html {
+  scroll-padding-top: 5rem; /* navbar je ovde zalepljen za vrh; a kad kliknem na link ka sekciji, on treba da ostavi 5rem kako navbar ne bi prekrio naslov */
+}
+
+body {
+  line-height: 1.65;        /* razmak izmedju redova teksta */
+}
+
+p {
+  max-width: 42rem;         /* oprez na sirinu paragrafa/prelom teksta */
+}
+
+
+/* TIPOGRAFIJA */
+
+/* Naslov */
+
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* Nezniji deo naslova, "Before the" */
+
+.light {
+  font-weight: 300;
+}
+
+h2 {
+  font-size: 2.25rem;
+  margin-bottom: 1.5rem;
+}
+
+/* .label za oznake IZNAD naslova, "P R O L O G U E" */
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;  
+  letter-spacing: 0.25em;     /* veci razmaci izmedju slova */
+  color: var(--muted);
+  margin-bottom: 0.75rem;
+}
+
+/* Crna linija ispod naslova */
+
+.rule {
+  display: block;
+  width: 40px;
+  height: 2px;
+  background: var(--ink);
+  margin: 1.75rem 0;
+}
+
+/* .narrator glas */
+
+.narrator {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: 1.5rem;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+
+/* NAVBAR
+   .navbar-brand = "punoglavac" (vodi na pocetnu)
+   .nav-link     = stavke menija (Rooms, Now, Contact) */
+
+.site-nav {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+
+.site-nav .navbar-brand {
+  font-weight: 500;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: lowercase; 
+}
+
+.site-nav .nav-link {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--muted);
+}
+
+.site-nav .nav-link:hover {
+  color: var(--ink);
+}
+
+/* Drop-down meni "Rooms" */
+
+.dropdown-menu {
+  --bs-dropdown-link-active-bg: var(--ink);   /* boja dok je selektovano (ako bih ostavila po default-u bilo bi sa bootstrap plavom bojom) */
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 0.5rem;
+}
+
+.dropdown-item {
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.dropdown-item:hover {
+  background: var(--sand);
+}
+
+/* Hamburger dugme na telefonu */
+.navbar-toggler {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+
+/* DUGMAD
+   Opet, bootstrap ima svoje dugme (.btn), pa mu dodeljujem nove vrednosti */
+
+/* Crno */
+
+.btn-ink {
+  --bs-btn-bg: var(--ink);
+  --bs-btn-color: var(--paper);
+  --bs-btn-border-color: var(--ink);
+  --bs-btn-hover-bg: var(--ink-2);
+  --bs-btn-hover-color: var(--paper);
+  --bs-btn-hover-border-color: var(--ink-2);
+  --bs-btn-active-bg: var(--ink-2);
+  --bs-btn-active-color: var(--paper);
+  --bs-btn-active-border-color: var(--ink-2);
+  --bs-btn-border-radius: 999px;      /* potpuno zaobljeno = pilula */
+  --bs-btn-padding-x: 1.5rem;
+  --bs-btn-padding-y: 0.7rem;
+}
+
+/* Border */
+
+.btn-line {
+  --bs-btn-bg: transparent;
+  --bs-btn-color: var(--ink);
+  --bs-btn-border-color: var(--ink);
+  --bs-btn-hover-bg: var(--ink);
+  --bs-btn-hover-color: var(--paper);
+  --bs-btn-hover-border-color: var(--ink);
+  --bs-btn-active-bg: var(--ink);
+  --bs-btn-active-color: var(--paper);
+  --bs-btn-active-border-color: var(--ink);
+  --bs-btn-border-radius: 999px;
+  --bs-btn-padding-x: 1.5rem;
+  --bs-btn-padding-y: 0.7rem;
+}
+
+/* arrow se prelazom/hover pomeri udesno */
+
+.arrow {
+  display: inline-block;
+  margin-left: 0.5rem;
+  transition: transform 0.2s;
+}
+
+.btn:hover .arrow {
+  transform: translateX(4px);
+}
+
+
+/* MOJE SEKCIJE */
+
+.hero {
+  padding: 6rem 0 5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-title {
+  font-size: 4.5rem;
+  line-height: 1.05;
+}
+
+.hero-lead {
+  font-size: 1.25rem;
+  color: var(--ink-2);
+}
+
+/* Crtez za dobrodoslicu */
+.hero-art {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+}
+
+.section {
+  padding: 5rem 0;
+  border-bottom: 1px solid var(--line);   /* tanka linija za razdvajanje */
+}
+
+
+/* SOBE (kartice na home) */
+/* kartica je zapravo link */
+
+.room-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;                   /* sve kartice u tom istom redu da budu iste visine */
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;               /* slika ne izlazi preko zaobljenih uglova */
+  color: var(--ink);
+  text-decoration: none;          /* link da nema liniju ispod sebe */
+  transition: background-color 0.25s, color 0.25s, border-color 0.25s, transform 0.25s;
+}
+
+/* Hover: kartica postane tamna i malo se podigne */
+
+.room-card:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+  transform: translateY(-4px);
+}
+
+/* Mesto za sliku */
+.room-media {
+  background: var(--sand);
+}
+
+/* Privremeni ispis dok ne izaberem slike */
+
+.room-placeholder {
+  display: flex;
+  align-items: center;            /* po vertikali */
+  justify-content: center;        /* po horizontali */
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* slika je prvo crno-bela, a na hover dobija boju */
+
+.room-media img {
+  object-fit: cover;
+  filter: grayscale(1);
+  transition: filter 0.4s;
+}
+
+.room-card:hover .room-media img {
+  filter: none;
+}
+
+.room-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;                   /* kartice lepo zauzme sav preostali prostor */
+  padding: 1.5rem;
+}
+
+/* Oznake tipa UNIVERSITY, SEMINAR etc. */
+.room-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  border: 1px solid currentColor; /* okvir da mi bude iste boje kao sam tekst */
+  border-radius: 999px;
+  padding: 0.2rem 0.75rem;
+}
+
+/* WHERE oznaka */
+
+.room-label-where {
+  color: var(--muted);
+}
+
+.room-card:hover .room-label-where {
+  color: var(--line);
+}
+
+.room-name {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+  color: inherit;             /* prvo da uzime boju kartice, pa sa hover-om postane svetla */
+}
+
+.room-project {
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+}
+
+.room-card:hover .room-project {
+  color: var(--line);
+}
+
+/* strelica na dnu kartice */
+.room-go {
+  margin-top: auto;               /* kako bi strelica bila na dnu */
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;             /* krug */
+  background: var(--ink);
+  color: var(--paper);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.25s, color 0.25s, transform 0.25s;
+}
+
+.room-card:hover .room-go {
+  background: var(--paper);
+  color: var(--ink);
+  transform: translateX(4px);
+}
+
+
+/* NOW I KONTAKT */
+
+/* Tackice ispred */
+
+.now-item {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ink);
+  margin-right: 0.6rem;
+}
+
+.contact {
+  padding: 7rem 0;
+}
+
+.contact-title {
+  font-size: 3.5rem;
+  margin-bottom: 2rem;
+}
+
+
+/* FOOTER */
+.site-footer {
+  padding: 2rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+}
+
+
+/* STRANICA SOBE */
+
+.room-hero {
+  padding: 4rem 0 3rem;
+}
+
+/* Link "All rooms" */
+
+.back-link {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--ink);
+}
+
+.room-title {
+  font-size: 3.5rem;
+  margin: 1.5rem 0 0.25rem;
+}
+
+.room-subtitle {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: 1.5rem;
+  color: var(--ink-2);
+}
+
+/* Velika slika sobe */
+
+.room-image {
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--sand);
+  margin-bottom: 3rem;
+}
+
+/* Poslovni deo */
+.room-section {
+  margin-bottom: 2.5rem;
+}
+
+/* Naslovi sekcija (CONTEXT, PROBLEM etc.) */
+
+.room-section h2,
+.room-section h3 {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.75rem;
+}
+
+.room-section h3 {
+  margin-top: 1.75rem;
+}
+
+/* U slucaju da soba ima dva projekta/svaki projekat je kao zaobljena kartica; mozda izbacim jednan od ta dva? */
+
+.project-block {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 2rem;
+}
+
+/* Ime projekta u kartici */
+.project-block h2 {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+
+/* Placeholder text dok ne smislim sta zelim */
+
+.placeholder-text {
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* Buttons za navigaciju soba */
+
+.room-nav {
+  border-top: 1px solid var(--line);
+  padding-top: 2rem;
+  margin-top: 3rem;
+}

@@ -1,1 +1,316 @@
-<h1>coming soon!</h1>
+<!DOCTYPE html>
+<html lang="en"> <!-- lang: jezik sajta -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- da telefon prikaže pravu širinu -->
+  <title>Marija Masa Jovanovic · Before the name</title>
+  <meta name="description" content="Portfolio of Marija Masa Jovanovic: business analysis, product thinking and design. Projects from university, hackathons, summer schools and seminars.">
+
+  <!-- 1) Bootstrap CSS, tačna verzija 5.3.3 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+  <!-- 2) Google Fonts: Roboto Slab (naslovi), Inter (tekst), IBM Plex Mono (oznake) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&family=Roboto+Slab:wght@300;700&display=swap">
+
+  <!-- 3) Moj CSS, poslednji, da bi moja pravila pobedila -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header>
+    <!-- navbar-expand-lg: meni je ceo na širokom ekranu, a hamburger na uskom
+         sticky-top: navbar ostaje zalepljen za vrh dok skroluješ -->
+    <nav class="navbar navbar-expand-lg site-nav sticky-top">
+      <div class="container">
+
+        <!-- Tvoj znak levo, vodi na početnu -->
+        <a class="navbar-brand" href="index.html">punoglavac</a>
+
+        <!-- Hamburger dugme, vidi se samo na telefonu. data-bs-target kaže koji meni otvara -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Stavke menija. ms-auto ih gura udesno -->
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+
+            <!-- Padajući meni Rooms -->
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Rooms</a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="#rooms">All rooms</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <!-- d-flex justify-content-between: ime sobe levo, projekat desno -->
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="rooms/meko.html">The Room Before the Name <span class="text-secondary">Meko</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="rooms/web3-kamp.html">The Vault <span class="text-secondary">Web3 Kamp</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="rooms/stratid.html">The Watchtower <span class="text-secondary">Stratid</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="rooms/decypher.html">The Stable <span class="text-secondary">DeCypher</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="rooms/hera.html">The Lab <span class="text-secondary">Hera</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="rooms/momak-u-stilu.html">The Set <span class="text-secondary">Momak u stilu</span></a></li>
+              </ul>
+            </li>
+
+            <!-- Linkovi ka sekcijama na ovoj stranici (# + id sekcije) -->
+            <li class="nav-item"><a class="nav-link" href="#now">Now</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+            <!-- Dugme za CV. TODO: stavi PDF u assets/cv/ pod ovim imenom -->
+            <li class="nav-item"><a class="btn btn-ink" href="assets/cv/marija-masa-jovanovic-cv.pdf">CV</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- ============ HERO: prvo što posetilac vidi ============ -->
+    <section class="hero">
+      <div class="container">
+        <!-- align-items-center: tekst i crtež vertikalno poravnati u sredini -->
+        <div class="row align-items-center g-5">
+
+          <!-- Tekst levo: 7 od 12 kolona -->
+          <div class="col-lg-7">
+            <p class="label">Portfolio · 2026</p>
+            <!-- "Before the" tanko, "name." debelo. <br> = novi red -->
+            <h1 class="hero-title"><span class="light">Before the</span><br>name.</h1>
+            <span class="rule"></span>
+            <!-- <strong>: podebljano, da se ime istakne -->
+            <p class="hero-lead">You are looking at the work of <strong>Marija Masa Jovanovic</strong>. I work in the space before things have a name, where ideas are still people, problems and possibilities.</p>
+            <p class="text-secondary">Business analysis, product thinking and design: from personas and requirements to tested prototypes.</p>
+            <a class="btn btn-ink mt-3" href="#rooms">Enter the rooms <span class="arrow">&rarr;</span></a>
+          </div>
+
+          <!-- Crtež desno: 5 od 12 kolona. text-center = crtež u sredini kolone.
+               Ovo je SVG, crtež napisan kodom: linije (path), krug (circle), pravougaonik (rect).
+               Kasnije ga možeš zameniti svojim crtežom: <img src="assets/img/door.svg" alt=""> -->
+          <div class="col-lg-5 text-center">
+            <svg class="hero-art" viewBox="0 0 320 360" fill="none" stroke="#111111" stroke-width="2.5"
+                 stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Line drawing of an open door">
+              <!-- znak sa brojem iznad vrata -->
+              <rect x="128" y="22" width="56" height="24" rx="4"/>
+              <path d="M146 34h20"/>
+              <!-- tamni prostor iza vrata -->
+              <path d="M94 318 L95 62 Q152 57 210 62 L209 318 Z" fill="#111111"/>
+              <!-- otvorena vrata -->
+              <path d="M95 62 L48 84 L46 334 L94 318 Z" fill="#F6F4EE"/>
+              <circle cx="60" cy="206" r="4" fill="#111111"/>
+              <!-- svetlo na podu ispred vrata -->
+              <path d="M97 320 L207 320 L292 348 L64 348 Z" fill="#E6E1D7" stroke="none"/>
+              <!-- pod -->
+              <path d="M16 320 Q160 315 304 321"/>
+              <!-- male linije kao sjaj -->
+              <path d="M238 70 l14 -10"/>
+              <path d="M244 96 l18 0"/>
+              <path d="M238 122 l14 10"/>
+            </svg>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ PROLOGUE: priča o Pre imena ============ -->
+    <section id="prologue" class="section">
+      <div class="container">
+        <!-- Bootstrap grid: na širokom ekranu naslov levo (4 od 12 kolona), tekst desno (8 od 12).
+             Na uskom ekranu jedno ispod drugog. g-4 = razmak između kolona -->
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <p class="label">Prologue</p>
+            <h2><span class="light">The turning</span><br>point</h2>
+          </div>
+          <div class="col-lg-8">
+            <p class="narrator">Every room here begins with the same question: who is this for?</p>
+            <!-- NACRT: prepravi svojim rečima -->
+            <p>My bachelor's thesis in Multimedia Design was called <em>Pre imena</em>, Serbian for "before the name". I created three proto-personas inspired by literary characters, Raskolnikov, Josef K. and Proust's narrator, and translated the priorities of each one into a different version of Meko, an app for booking ceramics workshops. Then I tested all three with 28 people.</p>
+            <p>Somewhere between the personas and the results, I realised that what I love is not the final screen, but everything that comes before it: understanding people, structuring the problem and deciding what should exist at all. That is the work I have been doing since, in business analysis, hackathons, summer schools and seminars.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ ROOMS: mreža kartica ============ -->
+    <section id="rooms" class="section">
+      <div class="container">
+
+        <!-- Zaglavlje sekcije: naslov levo, narator desno -->
+        <div class="row g-4 mb-5 align-items-end">
+          <div class="col-lg-5">
+            <p class="label">Rooms</p>
+            <h2 class="mb-0"><span class="light">Enter the</span><br>rooms</h2>
+          </div>
+          <div class="col-lg-7">
+            <p class="narrator">Everything here starts out of focus, before it has a name. Hover over a room, and it becomes clear.</p>
+            <p class="text-secondary mb-0">Each room holds a project I worked on, at university, hackathons, summer schools, seminars and on a film set.</p>
+          </div>
+        </div>
+
+        <!-- row-cols-1: na telefonu 1 kartica u redu
+             row-cols-md-2: na tabletu 2
+             row-cols-lg-3: na računaru 3 (6 soba = 2 reda po 3)
+             g-4: razmak između kartica -->
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+          <!-- SOBA 1. Šablon kartice: kopiraj ceo <div class="col"> za novu sobu -->
+          <div class="col">
+            <a class="room-card" href="rooms/meko.html">
+              <!-- ratio ratio-16x9: mesto za sliku uvek ima odnos 16:9.
+                   Kasnije umesto <div class="room-placeholder">Photo</div> ide:
+                   <img src="assets/img/meko.webp" alt="OPIS SLIKE"> -->
+              <div class="room-media ratio ratio-16x9"><div class="room-placeholder">Photo</div></div>
+              <div class="room-body">
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <span class="room-label">University</span>
+                  <span class="room-label room-label-where">RAF</span>
+                </div>
+                <h3 class="room-name">The Room Before the Name</h3>
+                <p class="room-project">Pre imena / Meko</p>
+                <span class="room-go">&rarr;</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- SOBA 2: dva projekta iz Petnice -->
+          <div class="col">
+            <a class="room-card" href="rooms/web3-kamp.html">
+              <div class="room-media ratio ratio-16x9"><div class="room-placeholder">Photo</div></div>
+              <div class="room-body">
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <span class="room-label">Seminar</span>
+                  <span class="room-label room-label-where">Web3 Kamp, Petnica</span>
+                </div>
+                <h3 class="room-name">The Vault</h3>
+                <p class="room-project">Bouncer and Account Abstraction research</p>
+                <span class="room-go">&rarr;</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- SOBA 3 -->
+          <div class="col">
+            <a class="room-card" href="rooms/stratid.html">
+              <div class="room-media ratio ratio-16x9"><div class="room-placeholder">Photo</div></div>
+              <div class="room-body">
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <span class="room-label">Hackathon</span>
+                  <span class="room-label room-label-where">Garaza</span>
+                </div>
+                <h3 class="room-name">The Watchtower</h3>
+                <p class="room-project">Stratid</p>
+                <span class="room-go">&rarr;</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- SOBA 4 -->
+          <div class="col">
+            <a class="room-card" href="rooms/decypher.html">
+              <div class="room-media ratio ratio-16x9"><div class="room-placeholder">Photo</div></div>
+              <div class="room-body">
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <span class="room-label">Summer school</span>
+                  <span class="room-label room-label-where">HEC-TUM</span>
+                </div>
+                <h3 class="room-name">The Stable</h3>
+                <p class="room-project">DeCypher</p>
+                <span class="room-go">&rarr;</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- SOBA 5. &amp; je HTML entitet za znak & -->
+          <div class="col">
+            <a class="room-card" href="rooms/hera.html">
+              <div class="room-media ratio ratio-16x9"><div class="room-placeholder">Photo</div></div>
+              <div class="room-body">
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <span class="room-label">Hackathon</span>
+                  <span class="room-label room-label-where">R&amp;D for Her</span>
+                </div>
+                <h3 class="room-name">The Lab</h3>
+                <p class="room-project">Hera</p>
+                <span class="room-go">&rarr;</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- SOBA 6 -->
+          <div class="col">
+            <a class="room-card" href="rooms/momak-u-stilu.html">
+              <div class="room-media ratio ratio-16x9"><div class="room-placeholder">Photo</div></div>
+              <div class="room-body">
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                  <span class="room-label">Film set</span>
+                  <span class="room-label room-label-where">Studio 6</span>
+                </div>
+                <h3 class="room-name">The Set</h3>
+                <p class="room-project">Momak u stilu</p>
+                <span class="room-go">&rarr;</span>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ NOW: šta trenutno radim ============ -->
+    <section id="now" class="section">
+      <div class="container">
+        <p class="label">Now</p>
+        <h2><span class="light">What I am doing</span> now</h2>
+        <!-- Tri stavke u redu (na računaru), sa tačkicom ispred -->
+        <ul class="list-unstyled row g-4 mt-2">
+          <li class="col-md-4 now-item"><span class="dot"></span>Studying for the International Master of Business Informatics, Faculty of Economics, Belgrade</li>
+          <li class="col-md-4 now-item"><span class="dot"></span>Learning Python, SQL and data analysis</li>
+          <li class="col-md-4 now-item"><span class="dot"></span>Building this site, my first project on GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- ============ CONTACT: završna sekcija, centrirana ============ -->
+    <!-- text-center: Bootstrap klasa, centrira tekst -->
+    <section id="contact" class="contact text-center">
+      <div class="container">
+        <p class="label mx-auto">Contact</p> <!-- mx-auto: centrira pasus (on ima max-width iz CSS-a) -->
+        <h2 class="contact-title"><span class="light">Knock on the</span> door</h2>
+        <!-- justify-content-center: dugmad u sredini -->
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+          <!-- TODO: upiši mejl koji želiš da bude javan (mailto: otvara program za mejl) -->
+          <a class="btn btn-ink" href="mailto:you@example.com">Email <span class="arrow">&rarr;</span></a>
+          <!-- TODO: link ka LinkedIn profilu. target="_blank" otvara novi tab -->
+          <a class="btn btn-line" href="#" target="_blank">LinkedIn</a>
+          <a class="btn btn-line" href="https://github.com/marijamasajovanovic" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <!-- border-top: Bootstrap klasa, tanka linija iznad -->
+  <footer class="site-footer border-top">
+    <div class="container text-center">
+      <p class="text-secondary mx-auto mb-0">© 2026</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JavaScript: potreban da rade dropdown Rooms i hamburger meni.
+       Ide na kraj body-ja, da se prvo učita sadržaj stranice -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
