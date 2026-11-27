@@ -293,7 +293,7 @@ h2 {
 
 /* Problem oko vertikalne slike/pravilno da ih sece, od vrha */
 .img-top {
-  object-position: top;
+  object-position: center 20%;
 }
 
 /* Slika u svakoj sobi treba da popuni okvir 21:9 bez ikakvog razvlacenja/deformisanja (visak seci) */
