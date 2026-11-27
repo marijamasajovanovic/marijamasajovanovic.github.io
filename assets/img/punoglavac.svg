@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <!-- Telo punoglavca, nacrtano od tri kruga (prečnika 100, 50 i 25):
-       M = kreni od tačke, H = vodoravna linija, A = luk kruga, Z = zatvori oblik -->
-  <path d="M0 0 H50 A50 50 0 0 1 50 100 H25 A25 25 0 0 1 25 50 H50 A50 50 0 0 1 0 0 Z" fill="#111111"/>
-  <!-- Oko: beli kružić (boja papira sa sajta) -->
-  <circle cx="12.5" cy="69" r="9" fill="#F6F4EE"/>
-</svg>
