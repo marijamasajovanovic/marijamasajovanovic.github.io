@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Watchtower · Stratid · Marija Masa Jovanovic</title>
+  <meta name="description" content="The Watchtower: Stratid. A room from the portfolio of Marija Masa Jovanovic.">
+
+  <!-- Isto kao na početnoj, samo sa ../ jer je ova stranica u folderu rooms/ -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&family=Roboto+Slab:wght@300;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR (isti u svim sobama) ============
+       Linkovi ka drugim sobama nemaju ../ jer su sve sobe u istom folderu.
+       Linkovi ka početnoj imaju ../ (jedan folder gore). -->
+  <header>
+    <nav class="navbar navbar-expand-lg site-nav sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="../index.html">punoglavac</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Rooms</a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="../index.html#rooms">All rooms</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="meko.html">The Room Before the Name <span class="text-secondary">Meko</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="web3-kamp.html">The Vault <span class="text-secondary">Web3 Kamp</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="stratid.html">The Watchtower <span class="text-secondary">Stratid</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="decypher.html">The Stable <span class="text-secondary">DeCypher</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="hera.html">The Lab <span class="text-secondary">Hera</span></a></li>
+                <li><a class="dropdown-item d-flex justify-content-between gap-4" href="momak-u-stilu.html">The Set <span class="text-secondary">Momak u stilu</span></a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#now">Now</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#contact">Contact</a></li>
+            <li class="nav-item"><a class="btn btn-ink" href="../assets/cv/marija-masa-jovanovic-cv.pdf">CV</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- ============ ULAZ U SOBU: ime, projekat, oznake, narator ============ -->
+    <section class="room-hero">
+      <div class="container">
+        <a class="back-link" href="../index.html#rooms">&larr; All rooms</a>
+
+        <h1 class="room-title">The Watchtower</h1>
+        <p class="room-subtitle">Stratid</p>
+
+        <div class="d-flex flex-wrap gap-2 mb-4">
+          <span class="room-label">Hackathon</span>
+          <span class="room-label room-label-where">Garaza</span>
+        </div>
+
+        <!-- Narator: jedna rečenica tankim serif fontom. Posle nje ide poslovni deo -->
+        <p class="narrator">Before it had a name, Stratid was a blind spot: a building changes, and nobody tells the insurer.</p>
+      </div>
+    </section>
+
+
+    <div class="container">
+
+      <!-- ============ SLIKA: zasad blok sa natpisom "Photo", široki odnos 21:9 ============
+           Kasnije umesto <div class="room-placeholder">Photo</div> ide:
+           <img src="../assets/img/IME-SLIKE.webp" alt="OPIS SLIKE" class="object-fit-cover"> -->
+      <div class="room-image ratio ratio-21x9">
+        <div class="room-placeholder">Photo</div>
+      </div>
+
+      <!-- ============ POSLOVNI DEO SOBE ============
+           col-lg-8: tekst zauzima 8 od 12 kolona, da linije ne budu preduge -->
+      <div class="row">
+        <div class="col-lg-8">
+          <!-- Ključne informacije: običan tekst, jedna ispod druge -->
+          <section class="room-section">
+            <h2>Key information</h2>
+            <ul class="list-unstyled">
+              <li><strong>Where:</strong> Garaza and Context Community hackathon, Belgrade</li>
+              <li><strong>When:</strong> <span class="placeholder-text">20XX</span></li>
+              <li><strong>Team:</strong> <span class="placeholder-text">TODO</span></li>
+              <li><strong>My role:</strong> <span class="placeholder-text">TODO</span></li>
+            </ul>
+          </section>
+
+          <section class="room-section">
+            <h2>Context</h2>
+            <p>A B2B SaaS concept developed at a hackathon organised by Garaza and Context Community.</p>
+          </section>
+
+          <section class="room-section">
+            <h2>Problem</h2>
+            <p>Commercial property insurers price a policy based on what a building looks like when the policy is written. When the building changes, through renovations, new tenants or violations, the insurer often finds out only when a claim arrives, and by then the coverage no longer matches the risk.</p>
+          </section>
+
+          <section class="room-section">
+            <h2>What we built</h2>
+            <p>Stratid monitors public building data for New York City and alerts insurers to potential coverage gaps. We produced a pitch deck, a dashboard UI, a financial model and a launch post.</p>
+          </section>
+
+          <section class="room-section">
+            <h2>Outcome</h2>
+            <p>The judges responded well to the idea, although the project did not win a prize.</p>
+          </section>
+
+          <section class="room-section">
+            <h2>What I learned</h2>
+            <p class="placeholder-text">TODO: one or two sentences about what you learned.</p>
+          </section>
+        </div>
+      </div>
+
+      <!-- ============ PRETHODNA I SLEDEĆA SOBA ============ -->
+      <nav class="room-nav d-flex flex-wrap justify-content-between gap-3 mb-5" aria-label="Rooms">
+        <a class="btn btn-line" href="web3-kamp.html">&larr; The Vault</a>
+        <a class="btn btn-ink" href="decypher.html">The Stable <span class="arrow">&rarr;</span></a>
+      </nav>
+
+    </div>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer border-top">
+    <div class="container text-center">
+      <p class="text-secondary mx-auto mb-0">© 2026</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
