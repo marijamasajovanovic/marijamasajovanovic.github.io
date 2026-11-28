@@ -6,7 +6,6 @@
   <title>The Set · Momak u stilu · Marija Masa Jovanovic</title>
   <meta name="description" content="The Set: Momak u stilu. A room from the portfolio of Marija Masa Jovanovic.">
 
-  <!-- Isto kao na početnoj, samo sa ../ jer je ova stranica u folderu rooms/ -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,9 +14,7 @@
 </head>
 <body>
 
-  <!-- ============ NAVBAR (isti u svim sobama) ============
-       Linkovi ka drugim sobama nemaju ../ jer su sve sobe u istom folderu.
-       Linkovi ka početnoj imaju ../ (jedan folder gore). -->
+  <!-- NAVBAR -->
   <header>
     <nav class="navbar navbar-expand-lg site-nav sticky-top">
       <div class="container">
@@ -53,7 +50,7 @@
 
   <main>
 
-    <!-- ============ ULAZ U SOBU: ime, projekat, oznake, narator ============ -->
+    <!-- ULAZ U SOBU -->
     <section class="room-hero">
       <div class="container">
         <a class="back-link" href="../index.html#rooms">&larr; All rooms</a>
@@ -66,7 +63,7 @@
           <span class="room-label room-label-where">Studio 6</span>
         </div>
 
-        <!-- Narator: jedna rečenica tankim serif fontom. Posle nje ide poslovni deo -->
+        <!-- Narator -->
         <p class="narrator">Before it had a name, this was a parked Fiat Stilo under the Ada bridge, and a crew of students who had never made a feature film.</p>
       </div>
     </section>
@@ -74,24 +71,21 @@
 
     <div class="container">
 
-      <!-- ============ SLIKA: zasad blok sa natpisom "Photo", široki odnos 21:9 ============
-           Kasnije umesto <div class="room-placeholder">Photo</div> ide:
-           <img src="../assets/img/IME-SLIKE.webp" alt="OPIS SLIKE" class="object-fit-cover"> -->
+      <!-- SLIKA -->
       <div class="room-image ratio ratio-21x9">
         <img class="img-top" src="../assets/img/momak.jpeg" alt="Momak">
       </div>
 
-      <!-- ============ POSLOVNI DEO SOBE ============
-           col-lg-8: tekst zauzima 8 od 12 kolona, da linije ne budu preduge -->
+      <!-- WORK -->
       <div class="row">
         <div class="col-lg-8">
-          <!-- Ključne informacije: običan tekst, jedna ispod druge -->
+          <!-- Info -->
           <section class="room-section">
             <h2>Key information</h2>
             <ul class="list-unstyled">
               <li><strong>Where:</strong> RAF Multimedia Design, Studio 6</li>
-              <li><strong>When:</strong> <span class="placeholder-text">20XX</span></li>
-              <li><strong>Team:</strong> Students from every year of the department</li>
+              <li><strong>When:</strong> <span class="placeholder-text">2026</span></li>
+              <li><strong>Team:</strong> The whole generation</li>
               <li><strong>My role:</strong> Marketing Team Lead</li>
             </ul>
           </section>
@@ -109,7 +103,6 @@
 
           <section class="room-section">
             <h2>Challenge</h2>
-            <!-- NACRT: proveri da li ovako vidiš izazov -->
             <p>A student film has no marketing budget, no distributor and no audience waiting for it. Promotion had to build interest during production, long before there was a finished film to show.</p>
           </section>
 
@@ -117,13 +110,9 @@
             <h2>What I did</h2>
             <p>As Marketing Team Lead, I was responsible for the full promotional strategy of the film: the social media campaign, behind-the-scenes content from the set, and podcast episodes recorded during production.</p>
             <h3>RAF Podcast, episode 5: Film i multimedija</h3>
-            <p>I hosted an episode with Luka Bogićević, director of photography, and Miloš Lazović, first assistant camera. I prepared around 40 questions covering roles on set, locations, the team and atmosphere, a short film education segment and closing reflections. From the episode, we cut three shorts:</p>
-            <ul>
-              <li><em>Krajnosti multimedije</em>: what multimedia means, and which departments worked on the film</li>
-              <li><em>Da li nas je fakultet spremio za ovo?</em>: how the faculty prepared students for a real set</li>
-              <li><em>13h druženja</em>: long, intense days of shooting and spending time together</li>
-            </ul>
-            <!-- target="_blank": otvara YouTube u novom tabu -->
+            <p>I hosted an episode with Luka Bogićević, director of photography, and Miloš Lazović, first assistant camera. I prepared around 40 questions covering roles on set, locations, the team and atmosphere, a short film education segment and closing reflections.</p>
+
+            <!-- target="_blank" za otvaranje YouTube-a u novom tabu -->
             <a class="btn btn-line" href="https://youtu.be/RpUnlbcH8F8" target="_blank">Watch the episode <span class="arrow">&rarr;</span></a>
           </section>
 
@@ -134,13 +123,12 @@
 
           <section class="room-section">
             <h2>What I learned</h2>
-            <!-- NACRT: tvoja rečenica sa LinkedIn-a, dopuni ako želiš -->
-            <p>Not everyone gets a story like this: a real production, made with friends, with professors who adapted their courses so that it could happen.</p>
+            <p>Not everyone gets a story like this: a real production, made with friends, with professors.</p>
           </section>
         </div>
       </div>
 
-      <!-- ============ PRETHODNA I SLEDEĆA SOBA ============ -->
+      <!-- PREVIOUS&NEXT -->
       <nav class="room-nav d-flex flex-wrap justify-content-between gap-3 mb-5" aria-label="Rooms">
         <a class="btn btn-line" href="hera.html">&larr; The Lab</a>
         <a class="btn btn-ink" href="meko.html">The Room Before the Name <span class="arrow">&rarr;</span></a>
@@ -150,7 +138,7 @@
   </main>
 
 
-  <!-- ============ FOOTER ============ -->
+  <!-- FOOTER -->
   <footer class="site-footer border-top">
     <div class="container text-center">
       <p class="text-secondary mx-auto mb-0">© 2026</p>
